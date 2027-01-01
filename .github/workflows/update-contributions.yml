@@ -23,7 +23,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           python - << 'EOF'
-          import os, requests
+          import os, re, requests
           from datetime import datetime
 
           token = os.environ.get("GH_TOKEN")
@@ -135,11 +135,34 @@ jobs:
           with open("assets/contributions.svg", "w", encoding="utf-8") as f:
               f.write(svg_content)
           print("Updated assets/contributions.svg")
+
+          if os.path.exists("README.md"):
+              with open("README.md", "r", encoding="utf-8") as f:
+                  readme = f.read()
+              updated = re.sub(
+                  r'(<img src="assets/contributions\.svg" alt=")\d+( contributions in the last year")',
+                  rf'\g<1>{total_contribs}\g<2>',
+                  readme,
+              )
+              updated = re.sub(
+                  r'(badge/Past%20Year-)\d+(-9ece6a)',
+                  rf'\g<1>{total_contribs}\g<2>',
+                  updated,
+              )
+              updated = re.sub(
+                  r'(alt="Past Year Contributions: )\d+(")',
+                  rf'\g<1>{total_contribs}\g<2>',
+                  updated,
+              )
+              if updated != readme:
+                  with open("README.md", "w", encoding="utf-8") as f:
+                      f.write(updated)
+                  print(f"Updated README.md rolling contribution count to {total_contribs}")
           EOF
 
       - name: Commit and Push Changes
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/contributions.svg
+          git add assets/contributions.svg README.md
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: auto-update contribution heatmap" && git push)

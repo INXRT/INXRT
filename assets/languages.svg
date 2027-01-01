@@ -1,0 +1,44 @@
+<svg width="794" height="108" viewBox="0 0 794 108" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="794" height="108" rx="8" fill="#0d1117" stroke="#30363d" stroke-width="1" />
+  <text x="16" y="22" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="600">Most Used Languages</text>
+  <text x="778" y="22" text-anchor="end" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="10">Across 23 repositories (public &amp; private)</text>
+
+  <!-- Stacked progress bar (total width: 762, x: 16..778) -->
+  <clipPath id="bar-clip">
+    <rect x="16" y="34" width="762" height="10" rx="5" />
+  </clipPath>
+  <g clip-path="url(#bar-clip)">
+    <rect x="16" y="34" width="359.89" height="10" fill="#f1e05a" />
+    <rect x="375.89" y="34" width="302.13" height="10" fill="#3178c6" />
+    <rect x="678.02" y="34" width="38.63" height="10" fill="#8b5cf6" />
+    <rect x="716.65" y="34" width="22.56" height="10" fill="#3572A5" />
+    <rect x="739.21" y="34" width="21.11" height="10" fill="#dea584" />
+    <rect x="760.32" y="34" width="17.68" height="10" fill="#e34c26" />
+  </g>
+
+  <!-- Legend row 1 -->
+  <circle cx="22" cy="64" r="4.5" fill="#f1e05a" />
+  <text x="33" y="68" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">JavaScript</text>
+  <text x="100" y="68" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">47.2%</text>
+
+  <circle cx="280" cy="64" r="4.5" fill="#3178c6" />
+  <text x="291" y="68" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">TypeScript</text>
+  <text x="358" y="68" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">39.7%</text>
+
+  <circle cx="538" cy="64" r="4.5" fill="#8b5cf6" />
+  <text x="549" y="68" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">CSS</text>
+  <text x="579" y="68" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">5.1%</text>
+
+  <!-- Legend row 2 -->
+  <circle cx="22" cy="86" r="4.5" fill="#3572A5" />
+  <text x="33" y="90" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">Python</text>
+  <text x="80" y="90" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">3.0%</text>
+
+  <circle cx="280" cy="86" r="4.5" fill="#dea584" />
+  <text x="291" y="90" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">Rust</text>
+  <text x="323" y="90" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">2.8%</text>
+
+  <circle cx="538" cy="86" r="4.5" fill="#e34c26" />
+  <text x="549" y="90" fill="#e6edf3" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11" font-weight="600">HTML</text>
+  <text x="588" y="90" fill="#7d8590" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11">2.3%</text>
+</svg>
