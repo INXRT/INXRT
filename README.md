@@ -71,6 +71,22 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
     </tr>
     <tr>
       <td align="center">
+        <img src="assets/logos/flp-inspect.png" alt="flp-inspect" width="48" /><br/>
+        <strong>flp-inspect</strong><br/>
+        <sub>FL Studio CLI &amp; Desktop Tool</sub>
+      </td>
+      <td>Read-only Rust CLI, library, and Tauri desktop app for inspecting, auditing, and diffing FL Studio <code>.flp</code> and <code>.zip</code> project files.</td>
+      <td>
+        <a href="https://github.com/INXRT/flp-inspect/releases/latest" target="_blank">
+          <img src="https://img.shields.io/github/v/release/INXRT/flp-inspect?style=flat-square&color=ff8514&label=Release&logo=rust&logoColor=white" alt="flp-inspect latest release" />
+        </a><br/>
+        <a href="https://github.com/INXRT/flp-inspect">
+          <img src="https://img.shields.io/badge/Repo-INXRT%2Fflp--inspect-6e5494?style=flat-square&logo=github&logoColor=white" alt="flp-inspect repo" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td align="center">
         <img src="assets/logos/villainarc.png" alt="Villain Arc Records" width="48" /><br/>
         <strong>Villain Arc Records</strong><br/>
         <sub>Electronic Record Label</sub>
@@ -178,7 +194,7 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
 
 <div align="center">
   <p>
-    <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,html,css,nextjs,react,vite,tailwind,nodejs,postgres,gcp,aws,cloudflare,firebase,docker,vercel,git,github&theme=dark" alt="SkillIcons" />
+    <img src="https://skillicons.dev/icons?i=ts,js,py,rust,cpp,html,css,nextjs,react,vite,tailwind,tauri,nodejs,postgres,gcp,aws,cloudflare,firebase,docker,vercel,git,github&theme=dark" alt="SkillIcons" />
   </p>
 </div>
 
@@ -188,10 +204,10 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
 
 | Category | Technologies |
 | :--- | :--- |
-| **Languages** | TypeScript, JavaScript, Python, C++, HTML5, CSS3 |
+| **Languages** | TypeScript, JavaScript, Python, Rust, C++, HTML5, CSS3 |
 | **Frontend** | Next.js, React, Vite, Tailwind CSS v4, Framer Motion, GSAP, Lenis |
 | **Cloud & Backend** | Node.js, Express, AWS S3, Google Cloud Run, Firebase, Cloudflare, PostgreSQL, Vercel |
-| **Tools** | Docker, Git, GitHub Actions, Sentry, FFmpeg, FL Studio |
+| **Tools & Desktop** | Tauri v2, Docker, Git, GitHub Actions, Sentry, FFmpeg, FL Studio |
 
 </details>
 
@@ -200,18 +216,24 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
 ### GitHub Stats
 
 <div align="center">
-  <!-- CONTRIBUTION HEATMAP (SHOWING ALL 394 CONTRIBUTIONS) -->
-  <img src="assets/contributions.svg" alt="394 contributions in the last year" width="100%" />
+  <!-- CONTRIBUTION HEATMAP (AUTO-UPDATED DAILY) -->
+  <img src="assets/contributions.svg" alt="568 contributions in the last year" width="100%" />
+
+  <br/><br/>
+
+  <!-- LANGUAGE BREAKDOWN (ACROSS ALL REPOSITORIES) -->
+  <img src="assets/languages.svg" alt="Most used languages across 23 repositories" width="100%" />
 
   <br/><br/>
 
   <!-- METRICS & STREAK -->
   <p>
-    <img src="https://img.shields.io/badge/Total%20Contributions-455%2B-7aa2f7?style=for-the-badge&logo=github&logoColor=white" />
-    <img src="https://img.shields.io/badge/Total%20Repositories-21-bb9af7?style=for-the-badge&logo=git&logoColor=white" />
-    <img src="https://img.shields.io/badge/Production%20Portals-6%20Live-7dcfff?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/Total%20Contributions-646%2B-7aa2f7?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions: 646+" />
+    <img src="https://img.shields.io/badge/Past%20Year-568-9ece6a?style=for-the-badge&logo=github&logoColor=white" alt="Past Year Contributions: 568" />
+    <img src="https://img.shields.io/badge/Total%20Repositories-23-bb9af7?style=for-the-badge&logo=git&logoColor=white" alt="Total Repositories: 23" />
+    <img src="https://img.shields.io/badge/Production%20Portals-6%20Live-7dcfff?style=for-the-badge&logo=vercel&logoColor=white" alt="Production Portals: 6 Live" />
   </p>
-  
+
   <img src="https://streak-stats.demolab.com/?user=INXRT&theme=tokyonight&hide_border=true" alt="GitHub Contributions & Streak" />
 </div>
 
