@@ -217,7 +217,7 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
 
 <div align="center">
   <!-- CONTRIBUTION HEATMAP (AUTO-UPDATED DAILY) -->
-  <img src="assets/contributions.svg" alt="568 contributions in the last year" width="100%" />
+  <img src="assets/contributions.svg" alt="575 contributions in the last year" width="100%" />
 
   <br/><br/>
 
@@ -229,7 +229,7 @@ I'm **INXRT** — music producer (Phonk, Brazilian Funk, etc) and full-stack web
   <!-- METRICS & STREAK -->
   <p>
     <img src="https://img.shields.io/badge/Total%20Contributions-646%2B-7aa2f7?style=for-the-badge&logo=github&logoColor=white" alt="Total Contributions: 646+" />
-    <img src="https://img.shields.io/badge/Past%20Year-568-9ece6a?style=for-the-badge&logo=github&logoColor=white" alt="Past Year Contributions: 568" />
+    <img src="https://img.shields.io/badge/Past%20Year-575-9ece6a?style=for-the-badge&logo=github&logoColor=white" alt="Past Year Contributions: 575" />
     <img src="https://img.shields.io/badge/Total%20Repositories-23-bb9af7?style=for-the-badge&logo=git&logoColor=white" alt="Total Repositories: 23" />
     <img src="https://img.shields.io/badge/Production%20Portals-6%20Live-7dcfff?style=for-the-badge&logo=vercel&logoColor=white" alt="Production Portals: 6 Live" />
   </p>
